@@ -29,7 +29,7 @@ venv.bak/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
-migrations/
+
 !*/migrations/__init__.py
 
 # Статика и медиа (если собираете их локально)
