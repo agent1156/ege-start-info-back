@@ -52,6 +52,13 @@ class TaskNumberOge(models.Model):
 
 
 class TaskOge(models.Model):
+    external_id = models.PositiveIntegerField(
+        unique=True, 
+        null=True, 
+        blank=True, 
+        db_index=True,
+        verbose_name='ID на источнике'
+    )
     is_active = models.BooleanField(
         default=True, verbose_name="Активно",
         help_text="Активность задачи"

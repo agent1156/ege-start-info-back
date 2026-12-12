@@ -1,0 +1,1009 @@
+<tbody><tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;8203) ' ); 
+  document.write( changeImageFilePath('Евпсихий решил серьезно заняться изучением языков программирования. Он записал одну и туже программу на разных языках.<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if (s < A) and (t > 5) and &#92; <br/>     (s > 5) and (t < A):<br/>    print("YES")<br/>  else:<br/>   print("NO")</td><td class="pre">  var s,t,A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) AND (t > 5) AND<br/>       (s > 5) AND (t < A)<br/>    then<br/>      writeln(&amp;YES&amp;)<br/>    else<br/>      writeln(&amp;NO&amp;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if( (s < A) AND (t > 5) AND <br/>        (s > 5) AND (t < A) )<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Евпсихий 9 раз запустил программу, при которых в качестве значений переменных s и t вводились следующие пары чисел:<br/><pre>  (1, 2); (12, 3); (3, 12); (11, 12); (−13, −12); <br/>  (−13, 12); (−14, 11); (10, 10); (10, 6) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «YES» 2 раза.') );
+  </script>(№&nbsp;8203) Евпсихий решил серьезно заняться изучением языков программирования. Он записал одну и туже программу на разных языках.<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if (s &lt; A) and (t &gt; 5) and \ <br>     (s &gt; 5) and (t &lt; A):<br>    print("YES")<br>  else:<br>   print("NO")</td><td class="pre">  var s,t,A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) AND (t &gt; 5) AND<br>       (s &gt; 5) AND (t &lt; A)<br>    then<br>      writeln(&amp;YES&amp;)<br>    else<br>      writeln(&amp;NO&amp;)<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if( (s &lt; A) AND (t &gt; 5) AND <br>        (s &gt; 5) AND (t &lt; A) )<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Евпсихий 9 раз запустил программу, при которых в качестве значений переменных s и t вводились следующие пары чисел:<br><pre>  (1, 2); (12, 3); (3, 12); (11, 12); (−13, −12); <br>  (−13, 12); (−14, 11); (10, 10); (10, 6) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «YES» 2 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p8203" onclick="showDiv('8203')">Показать ответ</a></p>
+  <div class="hidedata" id="8203"><script>
+  document.write( changeImageFilePath('2') );
+  </script>2</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6982) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6982) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6982" onclick="showDiv('6982')">Показать ответ</a></p>
+  <div class="hidedata" id="6982"><script>
+  document.write( changeImageFilePath('7') );
+  </script>7</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6981) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.') );
+  </script>(№&nbsp;6981) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6981" onclick="showDiv('6981')">Показать ответ</a></p>
+  <div class="hidedata" id="6981"><script>
+  document.write( changeImageFilePath('4') );
+  </script>4</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6980) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 7 раз.') );
+  </script>(№&nbsp;6980) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 7 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6980" onclick="showDiv('6980')">Показать ответ</a></p>
+  <div class="hidedata" id="6980"><script>
+  document.write( changeImageFilePath('10') );
+  </script>10</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6979) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.') );
+  </script>(№&nbsp;6979) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Сколько существует целых значений параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6979" onclick="showDiv('6979')">Показать ответ</a></p>
+  <div class="hidedata" id="6979"><script>
+  document.write( changeImageFilePath('5') );
+  </script>5</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6978) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.') );
+  </script>(№&nbsp;6978) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6978" onclick="showDiv('6978')">Показать ответ</a></p>
+  <div class="hidedata" id="6978"><script>
+  document.write( changeImageFilePath('-10') );
+  </script>-10</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6977) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.') );
+  </script>(№&nbsp;6977) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6977" onclick="showDiv('6977')">Показать ответ</a></p>
+  <div class="hidedata" id="6977"><script>
+  document.write( changeImageFilePath('-6') );
+  </script>-6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6976) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 7 раз.') );
+  </script>(№&nbsp;6976) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 7 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6976" onclick="showDiv('6976')">Показать ответ</a></p>
+  <div class="hidedata" id="6976"><script>
+  document.write( changeImageFilePath('4') );
+  </script>4</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6975) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 7 раз.') );
+  </script>(№&nbsp;6975) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 7 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6975" onclick="showDiv('6975')">Показать ответ</a></p>
+  <div class="hidedata" id="6975"><script>
+  document.write( changeImageFilePath('-5') );
+  </script>-5</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6974) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.') );
+  </script>(№&nbsp;6974) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6974" onclick="showDiv('6974')">Показать ответ</a></p>
+  <div class="hidedata" id="6974"><script>
+  document.write( changeImageFilePath('5') );
+  </script>5</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6973) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.') );
+  </script>(№&nbsp;6973) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6973" onclick="showDiv('6973')">Показать ответ</a></p>
+  <div class="hidedata" id="6973"><script>
+  document.write( changeImageFilePath('8') );
+  </script>8</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6972) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6972) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6972" onclick="showDiv('6972')">Показать ответ</a></p>
+  <div class="hidedata" id="6972"><script>
+  document.write( changeImageFilePath('15') );
+  </script>15</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6971) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 5:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 5)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 5)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br/>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6971) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 5:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 5)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 5)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (10, 15); (-6, -3); (11, 5); (8, -8); (4, -11); <br>  (12, 5), (-11, -8), (15, 0), (10, 7) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6971" onclick="showDiv('6971')">Показать ответ</a></p>
+  <div class="hidedata" id="6971"><script>
+  document.write( changeImageFilePath('9') );
+  </script>9</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6970) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6970) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6970" onclick="showDiv('6970')">Показать ответ</a></p>
+  <div class="hidedata" id="6970"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6969) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6969) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6969" onclick="showDiv('6969')">Показать ответ</a></p>
+  <div class="hidedata" id="6969"><script>
+  document.write( changeImageFilePath('10') );
+  </script>10</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6968) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6968) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6968" onclick="showDiv('6968')">Показать ответ</a></p>
+  <div class="hidedata" id="6968"><script>
+  document.write( changeImageFilePath('14') );
+  </script>14</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6967) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6967) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6967" onclick="showDiv('6967')">Показать ответ</a></p>
+  <div class="hidedata" id="6967"><script>
+  document.write( changeImageFilePath('11') );
+  </script>11</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6966) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 7:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 7)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 7)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.') );
+  </script>(№&nbsp;6966) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 7:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 7)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 7)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6966" onclick="showDiv('6966')">Показать ответ</a></p>
+  <div class="hidedata" id="6966"><script>
+  document.write( changeImageFilePath('-9') );
+  </script>-9</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6965) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 7:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 7)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 7)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.') );
+  </script>(№&nbsp;6965) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 7:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 7)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 7)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 8 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6965" onclick="showDiv('6965')">Показать ответ</a></p>
+  <div class="hidedata" id="6965"><script>
+  document.write( changeImageFilePath('-8') );
+  </script>-8</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6964) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 7:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 7)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 7)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6964) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 7:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 7)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 7)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6964" onclick="showDiv('6964')">Показать ответ</a></p>
+  <div class="hidedata" id="6964"><script>
+  document.write( changeImageFilePath('14') );
+  </script>14</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6963) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 7:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 7)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 7)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.') );
+  </script>(№&nbsp;6963) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 7:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 7)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 7)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 5 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6963" onclick="showDiv('6963')">Показать ответ</a></p>
+  <div class="hidedata" id="6963"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6962) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 7:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 7)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 7)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6962) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 7:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 7)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 7)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6962" onclick="showDiv('6962')">Показать ответ</a></p>
+  <div class="hidedata" id="6962"><script>
+  document.write( changeImageFilePath('18') );
+  </script>18</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6961) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A and t < 7:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) and (t < 7)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A && t < 7)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6961) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A and t &lt; 7:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) and (t &lt; 7)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A &amp;&amp; t &lt; 7)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6961" onclick="showDiv('6961')">Показать ответ</a></p>
+  <div class="hidedata" id="6961"><script>
+  document.write( changeImageFilePath('15') );
+  </script>15</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6960) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 12:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 12)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 12)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 3 раза.') );
+  </script>(№&nbsp;6960) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 12:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 12)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 12)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 3 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6960" onclick="showDiv('6960')">Показать ответ</a></p>
+  <div class="hidedata" id="6960"><script>
+  document.write( changeImageFilePath('15') );
+  </script>15</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6959) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 12:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 12)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 12)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 3 раза.') );
+  </script>(№&nbsp;6959) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 12:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 12)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 12)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 3 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6959" onclick="showDiv('6959')">Показать ответ</a></p>
+  <div class="hidedata" id="6959"><script>
+  document.write( changeImageFilePath('16') );
+  </script>16</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6958) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.') );
+  </script>(№&nbsp;6958) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6958" onclick="showDiv('6958')">Показать ответ</a></p>
+  <div class="hidedata" id="6958"><script>
+  document.write( changeImageFilePath('-7') );
+  </script>-7</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6957) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.') );
+  </script>(№&nbsp;6957) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 6 раз.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6957" onclick="showDiv('6957')">Показать ответ</a></p>
+  <div class="hidedata" id="6957"><script>
+  document.write( changeImageFilePath('1') );
+  </script>1</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6956) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6956) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6956" onclick="showDiv('6956')">Показать ответ</a></p>
+  <div class="hidedata" id="6956"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6955) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6955) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6955" onclick="showDiv('6955')">Показать ответ</a></p>
+  <div class="hidedata" id="6955"><script>
+  document.write( changeImageFilePath('10') );
+  </script>10</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6954) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 8:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 8)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 8)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6954) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 8:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 8)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 8)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите минимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6954" onclick="showDiv('6954')">Показать ответ</a></p>
+  <div class="hidedata" id="6954"><script>
+  document.write( changeImageFilePath('2') );
+  </script>2</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;6953) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  A = int(input())<br/>  if s < A or t > 8:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    readln(A);<br/>    if (s < A) or (t > 8)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y, A;<br/>    cin >> x;<br/>    cin >> y;<br/>    cin >> A;<br/>    if (s < A || t > 8)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br/>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.') );
+  </script>(№&nbsp;6953) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  A = int(input())<br>  if s &lt; A or t &gt; 8:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s, t, A: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    readln(A);<br>    if (s &lt; A) or (t &gt; 8)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y, A;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    cin &gt;&gt; A;<br>    if (s &lt; A || t &gt; 8)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (16, 12); (–8, –10); (18, 2); (5, –5); (1, –9); <br>  (10, 9); (–10, –2); (14, 1); (20, 5) </pre>Укажите максимальное целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» 4 раза.
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p6953" onclick="showDiv('6953')">Показать ответ</a></p>
+  <div class="hidedata" id="6953"><script>
+  document.write( changeImageFilePath('5') );
+  </script>5</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1260) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if y <= 100 or x > 90:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (y <= 100) or (x > 90)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (y <= 100 || x > 90)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (105, 100); (95, 110); (100, 95); (95, 90); <br/>  (105, 90); (85, 110); (100, 110); (85, 105); <br/>  (85, 95); (90, 100)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1260) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if y &lt;= 100 or x &gt; 90:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (y &lt;= 100) or (x &gt; 90)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (y &lt;= 100 || x &gt; 90)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (105, 100); (95, 110); (100, 95); (95, 90); <br>  (105, 90); (85, 110); (100, 110); (85, 105); <br>  (85, 95); (90, 100)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1260" onclick="showDiv('1260')">Показать ответ</a></p>
+  <div class="hidedata" id="1260"><script>
+  document.write( changeImageFilePath('2') );
+  </script>2</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1259) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if y >= 150 and x <= 200:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (y >= 150) and (x <= 200)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (y >= 150 && x <= 200)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (240, 180); (150, 200); (210, 200); (130, 150); <br/>  (190, 140); (210, 170); (180, 210); (170, 90);<br/>  (210, 210); (200, 150)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1259) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if y &gt;= 150 and x &lt;= 200:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (y &gt;= 150) and (x &lt;= 200)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (y &gt;= 150 &amp;&amp; x &lt;= 200)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (240, 180); (150, 200); (210, 200); (130, 150); <br>  (190, 140); (210, 170); (180, 210); (170, 90);<br>  (210, 210); (200, 150)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1259" onclick="showDiv('1259')">Показать ответ</a></p>
+  <div class="hidedata" id="1259"><script>
+  document.write( changeImageFilePath('4') );
+  </script>4</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1258) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if y > 30 or x < 20:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (y > 30) or (x < 20)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (y > 30 || x < 20)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (35, 25); (20, 35); (30, 20); (25, 10); (40, 30); <br/>  (15, 25); (20, 30); (35, 15); (35, 20); (30, 10)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1258) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if y &gt; 30 or x &lt; 20:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (y &gt; 30) or (x &lt; 20)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (y &gt; 30 || x &lt; 20)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (35, 25); (20, 35); (30, 20); (25, 10); (40, 30); <br>  (15, 25); (20, 30); (35, 15); (35, 20); (30, 10)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1258" onclick="showDiv('1258')">Показать ответ</a></p>
+  <div class="hidedata" id="1258"><script>
+  document.write( changeImageFilePath('2') );
+  </script>2</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1257) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if x < 25 and y <= 20:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (x < 25) and (y <= 20)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (x < 25 && y <= 20)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (15, 25); (10, 15); (20, 20); (25, 10); (10, 30); <br/>  (25, 20); (20, 30); (15, 20); (20, 15); (30, 10)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1257) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if x &lt; 25 and y &lt;= 20:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (x &lt; 25) and (y &lt;= 20)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (x &lt; 25 &amp;&amp; y &lt;= 20)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (15, 25); (10, 15); (20, 20); (25, 10); (10, 30); <br>  (25, 20); (20, 30); (15, 20); (20, 15); (30, 10)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1257" onclick="showDiv('1257')">Показать ответ</a></p>
+  <div class="hidedata" id="1257"><script>
+  document.write( changeImageFilePath('4') );
+  </script>4</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1256) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if x > 30 or y > 40:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (x > 30) or (y > 40)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (x > 30 || y > 40)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (30, 30); (50, 45); (40, 30); (45, 40); (30, 35); <br/>  (50, 55); (40, 50); (30, 40); (40, 55); (30, 35)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1256) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if x &gt; 30 or y &gt; 40:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (x &gt; 30) or (y &gt; 40)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (x &gt; 30 || y &gt; 40)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (30, 30); (50, 45); (40, 30); (45, 40); (30, 35); <br>  (50, 55); (40, 50); (30, 40); (40, 55); (30, 35)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1256" onclick="showDiv('1256')">Показать ответ</a></p>
+  <div class="hidedata" id="1256"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1255) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if x > 100 and y < 200:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (x > 100) and (y < 200)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (x > 100 && y < 200)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (230, 140); (90, 100); (210, 140); (200, 100); <br/>  (140, 210); (70, 80); (110, 120); (130, 140); <br/>  (180, 190); (80, 220)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1255) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if x &gt; 100 and y &lt; 200:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (x &gt; 100) and (y &lt; 200)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (x &gt; 100 &amp;&amp; y &lt; 200)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (230, 140); (90, 100); (210, 140); (200, 100); <br>  (140, 210); (70, 80); (110, 120); (130, 140); <br>  (180, 190); (80, 220)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1255" onclick="showDiv('1255')">Показать ответ</a></p>
+  <div class="hidedata" id="1255"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1254) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if x > 20 or y <= 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (x > 20) or (y <= 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (x > 20 || y <= 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (15, 25); (15, 10); (20, 15); (25, 10); (10, 20);<br/>  (10, 10); (20, 20); (15, 5); (20, 10); (10, 20)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1254) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if x &gt; 20 or y &lt;= 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (x &gt; 20) or (y &lt;= 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (x &gt; 20 || y &lt;= 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (15, 25); (15, 10); (20, 15); (25, 10); (10, 20);<br>  (10, 10); (20, 20); (15, 5); (20, 10); (10, 20)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1254" onclick="showDiv('1254')">Показать ответ</a></p>
+  <div class="hidedata" id="1254"><script>
+  document.write( changeImageFilePath('5') );
+  </script>5</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1253) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if x < 20 and y <= 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (x < 20) and (y <= 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (x < 20 && y <= 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (15, 25); (15, 10); (20, 5); (25, 10); (30, 10);<br/>  (10, 10); (20, 20); (15, 5); (20, 10); (10, 20)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1253) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if x &lt; 20 and y &lt;= 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (x &lt; 20) and (y &lt;= 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (x &lt; 20 &amp;&amp; y &lt;= 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (15, 25); (15, 10); (20, 5); (25, 10); (30, 10);<br>  (10, 10); (20, 20); (15, 5); (20, 10); (10, 20)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1253" onclick="showDiv('1253')">Показать ответ</a></p>
+  <div class="hidedata" id="1253"><script>
+  document.write( changeImageFilePath('3') );
+  </script>3</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1252) ' ); 
+  document.write( changeImageFilePath('(О. Щецова) Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br/>  y = int(input())<br/>  if x >= 10 or y < 20:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br/>  begin<br/>    readln(x);<br/>    readln(y);<br/>    if (x >= 10) or (y < 20)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int x, y;<br/>    cin >> x;<br/>    cin >> y;<br/>    if (x >= 10 || y < 20)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br/><pre>  (15, 25); (10, 5); (5, 20); (20, 10); (30, 30); <br/>  (5, 25); (20, 20); (5, 5); (10, 15); (10, 20)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1252) (О. Щецова) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  x = int(input())<br>  y = int(input())<br>  if x &gt;= 10 or y &lt; 20:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var x, y: integer;<br>  begin<br>    readln(x);<br>    readln(y);<br>    if (x &gt;= 10) or (y &lt; 20)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int x, y;<br>    cin &gt;&gt; x;<br>    cin &gt;&gt; y;<br>    if (x &gt;= 10 || y &lt; 20)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 10 запусков этой программы, при которых в качестве значений переменных <i>x</i> и <i>y</i> вводились следующие пары чисел:<br><pre>  (15, 25); (10, 5); (5, 20); (20, 10); (30, 30); <br>  (5, 25); (20, 20); (5, 5); (10, 15); (10, 20)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1252" onclick="showDiv('1252')">Показать ответ</a></p>
+  <div class="hidedata" id="1252"><script>
+  document.write( changeImageFilePath('8') );
+  </script>8</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1251) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 or t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) or (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 || t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1251) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 or t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) or (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 || t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1251" onclick="showDiv('1251')">Показать ответ</a></p>
+  <div class="hidedata" id="1251"><script>
+  document.write( changeImageFilePath('4') );
+  </script>4</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1250) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1250) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1250" onclick="showDiv('1250')">Показать ответ</a></p>
+  <div class="hidedata" id="1250"><script>
+  document.write( changeImageFilePath('8') );
+  </script>8</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1249) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1249) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1249" onclick="showDiv('1249')">Показать ответ</a></p>
+  <div class="hidedata" id="1249"><script>
+  document.write( changeImageFilePath('7') );
+  </script>7</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1248) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 or t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) or (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 || t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1248) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 or t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) or (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 || t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1248" onclick="showDiv('1248')">Показать ответ</a></p>
+  <div class="hidedata" id="1248"><script>
+  document.write( changeImageFilePath('2') );
+  </script>2</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1247) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1247) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1247" onclick="showDiv('1247')">Показать ответ</a></p>
+  <div class="hidedata" id="1247"><script>
+  document.write( changeImageFilePath('3') );
+  </script>3</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1246) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 and t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) and (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 && t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1246) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 and t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) and (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 &amp;&amp; t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1246" onclick="showDiv('1246')">Показать ответ</a></p>
+  <div class="hidedata" id="1246"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1245) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 and t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) and (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 && t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1245) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 and t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) and (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 &amp;&amp; t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1245" onclick="showDiv('1245')">Показать ответ</a></p>
+  <div class="hidedata" id="1245"><script>
+  document.write( changeImageFilePath('8') );
+  </script>8</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1244) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?') );
+  </script>(№&nbsp;1244) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «НЕТ»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1244" onclick="showDiv('1244')">Показать ответ</a></p>
+  <div class="hidedata" id="1244"><script>
+  document.write( changeImageFilePath('4') );
+  </script>4</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1243) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 or t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) or (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 || t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1243) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 or t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) or (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 || t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1243" onclick="showDiv('1243')">Показать ответ</a></p>
+  <div class="hidedata" id="1243"><script>
+  document.write( changeImageFilePath('5') );
+  </script>5</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1242) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1242) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1242" onclick="showDiv('1242')">Показать ответ</a></p>
+  <div class="hidedata" id="1242"><script>
+  document.write( changeImageFilePath('1') );
+  </script>1</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1241) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 and t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) and (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 && t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1241) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 and t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) and (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 &amp;&amp; t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1241" onclick="showDiv('1241')">Показать ответ</a></p>
+  <div class="hidedata" id="1241"><script>
+  document.write( changeImageFilePath('2') );
+  </script>2</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1240) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 or t < 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) or (t < 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 || t < 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1240) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 or t &lt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) or (t &lt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 || t &lt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1240" onclick="showDiv('1240')">Показать ответ</a></p>
+  <div class="hidedata" id="1240"><script>
+  document.write( changeImageFilePath('7') );
+  </script>7</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1239) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 or t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) or (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1239) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1239" onclick="showDiv('1239')">Показать ответ</a></p>
+  <div class="hidedata" id="1239"><script>
+  document.write( changeImageFilePath('6') );
+  </script>6</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1238) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s < 10 and t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s < 10) and (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s < 10 && t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1238) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &lt; 10 and t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &lt; 10) and (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &lt; 10 &amp;&amp; t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1238" onclick="showDiv('1238')">Показать ответ</a></p>
+  <div class="hidedata" id="1238"><script>
+  document.write( changeImageFilePath('3') );
+  </script>3</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1237) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s > 10 and t > 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s > 10) and (t > 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 && t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1237) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 and t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) and (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 &amp;&amp; t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1237" onclick="showDiv('1237')">Показать ответ</a></p>
+  <div class="hidedata" id="1237"><script>
+  document.write( changeImageFilePath('1') );
+  </script>1</div>
+  </td>
+</tr>
+<tr>
+  <td class="egeno"><span>6</span></td>
+  <td class="topicview">
+  <script>
+  document.write( '(№&nbsp;1236) ' ); 
+  document.write( changeImageFilePath('Дана программа:<br/><table class="code"><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br/>  t = int(input())<br/>  if s &gt; 10 or t &gt; 10:<br/>    print("ДА")<br/>  else:<br/>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br/>  begin<br/>    readln(s);<br/>    readln(t);<br/>    if (s &gt; 10) or (t &gt; 10)<br/>      then writeln(&apos;ДА&apos;)<br/>      else writeln(&apos;НЕТ&apos;)<br/>  end.</td><td class="pre">  #include &lt;iostream&gt;<br/>  using namespace std;<br/>  int main() {<br/>    int s,t;<br/>    cin >> s;<br/>    cin >> t;<br/>    if (s > 10 || t > 10)<br/>      cout << "ДА";<br/>    else<br/>      cout << "НЕТ";<br/>    }</td></tr></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br/><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br/>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?') );
+  </script>(№&nbsp;1236) Дана программа:<br><table class="code"><tbody><tr><th>Python</th><th>Паскаль</th><th>C++</th></tr><tr><td class="pre">  s = int(input())<br>  t = int(input())<br>  if s &gt; 10 or t &gt; 10:<br>    print("ДА")<br>  else:<br>    print("НЕТ")</td><td class="pre">  var s,t: integer;<br>  begin<br>    readln(s);<br>    readln(t);<br>    if (s &gt; 10) or (t &gt; 10)<br>      then writeln('ДА')<br>      else writeln('НЕТ')<br>  end.</td><td class="pre">  #include &lt;iostream&gt;<br>  using namespace std;<br>  int main() {<br>    int s,t;<br>    cin &gt;&gt; s;<br>    cin &gt;&gt; t;<br>    if (s &gt; 10 || t &gt; 10)<br>      cout &lt;&lt; "ДА";<br>    else<br>      cout &lt;&lt; "НЕТ";<br>    }</td></tr></tbody></table>Было проведено 9 запусков этой программы, при которых в качестве значений переменных <i>s</i> и <i>t</i> вводились следующие пары чисел:<br><pre>  (1, 2); (11, 2); (1, 12); (11, 12); (–11, –12); <br>  (–11, 12); (–12, 11); (10, 10); (10, 5)</pre>Сколько было запусков, при которых программа напечатала «ДА»?
+  </td>
+</tr>
+<tr>
+  <td></td>
+  <td class="answer">
+  <p><a href="javascript:void(0)" id="p1236" onclick="showDiv('1236')">Показать ответ</a></p>
+  <div class="hidedata" id="1236"><script>
+  document.write( changeImageFilePath('5') );
+  </script>5</div>
+  </td>
+</tr>
+</tbody>
