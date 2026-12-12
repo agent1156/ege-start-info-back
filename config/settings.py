@@ -33,7 +33,8 @@ INSTALLED_APPS = [
     'api',
     'contact', 
     'tasks',
-    'LessonPlan'
+    'LessonPlan',
+    'oge'
 ]
 
 MIDDLEWARE = [
