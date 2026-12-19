@@ -23,6 +23,7 @@ urlpatterns = [
     path('api/', include(router.urls)),
     path('api/oge/', include('oge.urls')),
     path('api/', include('LessonPlan.urls')), 
+    path('api/', include('videolessons.urls')),
     # НОВЫЙ ПУТЬ ДЛЯ СПИСКА ФИЛЬТРОВ
     path('api/filters/', FilterOptionsView.as_view(), name='filter-options'),
 ]

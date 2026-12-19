@@ -34,7 +34,8 @@ INSTALLED_APPS = [
     'contact', 
     'tasks',
     'LessonPlan',
-    'oge'
+    'oge',
+    'videolessons'
 ]
 
 MIDDLEWARE = [
