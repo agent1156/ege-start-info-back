@@ -5,15 +5,16 @@ import os
 BASE_DIR = Path(__file__).resolve().parent.parent
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = 'django-insecure-ваш-ключ'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-# ВАЖНО: Для локальной разработки здесь должно быть True
-DEBUG = True
+# ВАЖНО: Для продакшена здесь должно быть False
+DEBUG = False
 
-# ВАЖНО: Разрешаем локальные адреса
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+# ВАЖНО: Разрешаем домены и IP сервера
+ALLOWED_HOSTS = ['techiev.ru', 'www.techiev.ru', '111.88.115.235', '127.0.0.1', 'localhost']
 
 # Application definition
 INSTALLED_APPS = [
@@ -24,22 +25,23 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    
+
     # Сторонние приложения
     'rest_framework',
     'corsheaders',
-    
+
     # Ваши приложения
     'api',
-    'contact', 
+    'contact',
     'tasks',
     'LessonPlan',
     'oge',
-    'videolessons'
+    'videolessons',
+    'LessonPlan',
 ]
 
 MIDDLEWARE = [
-    'corsheaders.middleware.CorsMiddleware', # <--- ДОБАВИТЬ САМЫМ ПЕРВЫМ
+    'corsheaders.middleware.CorsMiddleware',  # Должен быть самым первым
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -51,7 +53,6 @@ MIDDLEWARE = [
 
 ROOT_URLCONF = 'config.urls'
 
-# ЭТОГО БЛОКА У ВАС НЕ ХВАТАЛО
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
@@ -80,18 +81,10 @@ DATABASES = {
 
 # Password validation
 AUTH_PASSWORD_VALIDATORS = [
-    {
-        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',
-    },
-    {
-        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',
-    },
-    {
-        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',
-    },
-    {
-        'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator',
-    },
+    {'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator'},
+    {'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator'},
+    {'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator'},
+    {'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator'},
 ]
 
 # Internationalization
@@ -102,15 +95,37 @@ USE_TZ = True
 
 # Static files (CSS, JavaScript, Images)
 STATIC_URL = 'static/'
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')  # Для Nginx
 
 # Default primary key field type
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # =========================================
-# ВАШИ НАСТРОЙКИ (CORS и DRF)
+# НАСТРОЙКИ ДЛЯ HTTPS И ДОМЕНА
+# =========================================
+
+# Доверенные источники для CSRF (нужно для админки и POST-запросов через HTTPS)
+CSRF_TRUSTED_ORIGINS = [
+    'https://techiev.ru',
+    'https://www.techiev.ru',
+    'http://111.88.115.235',
+]
+
+# За обратным прокси (Nginx) — чтобы Django понимал, что запрос пришёл по HTTPS
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+
+# Куки только по HTTPS (в продакшене)
+CSRF_COOKIE_SECURE = True
+SESSION_COOKIE_SECURE = True
+
+# =========================================
+# CORS и DRF
 # =========================================
 
 CORS_ALLOWED_ORIGINS = [
+    "https://techiev.ru",
+    "https://www.techiev.ru",
+    "http://111.88.115.235",
     "http://localhost:3000",
     "http://127.0.0.1:3000",
 ]
@@ -125,36 +140,29 @@ REST_FRAMEWORK = {
 # НАСТРОЙКИ ДИЗАЙНА АДМИНКИ (JAZZMIN)
 # =========================================
 JAZZMIN_SETTINGS = {
-    # Заголовки
     "site_title": "IT START Admin",
     "site_header": "IT START",
-    "site_brand": "IT START", # Логотип или текст в левом верхнем углу
+    "site_brand": "IT START",
     "welcome_sign": "Добро пожаловать в панель управления",
     "copyright": "IT START © 2026",
-
-    # Ссылки в верхнем меню
     "topmenu_links": [
-        {"name": "На сайт", "url": "http://localhost:3000", "new_window": True},
+        {"name": "На сайт", "url": "https://techiev.ru", "new_window": True},
     ],
-
-    # Иконки для моделей (можно использовать FontAwesome)
     "icons": {
         "auth": "fas fa-users-cog",
         "auth.user": "fas fa-user",
         "auth.Group": "fas fa-users",
-        "contact.contactrequest": "fas fa-envelope", # Иконка для ваших заявок
+        "contact.contactrequest": "fas fa-envelope",
     },
-
-    # Кастомизация цветов (UI Tweaks)
     "ui_tweaks": {
-        "navbar": "navbar-dark", # Темная шапка
+        "navbar": "navbar-dark",
         "no_navbar_border": True,
-        "sidebar": "sidebar-dark-primary", # Темный сайдбар
+        "sidebar": "sidebar-dark-primary",
         "sidebar_nav_child_indent": True,
         "sidebar_nav_compact_style": True,
         "sidebar_nav_legacy_style": False,
         "sidebar_nav_flat_style": False,
-        "theme": "default", # Можно попробовать "darkly", "flatly" и т.д.
+        "theme": "default",
         "button_classes": {
             "primary": "btn-primary",
             "secondary": "btn-secondary",
