@@ -9,37 +9,34 @@ class TaskSerializer(serializers.ModelSerializer):
     task_slug = serializers.CharField(source='task_number.slug', read_only=True)
     max_score = serializers.IntegerField(source='task_number.max_score', read_only=True)
     task_topic = serializers.CharField(source='task_number.topic', read_only=True)
-    
+
     # Достаем год из связанной таблицы TaskYear
     year = serializers.IntegerField(source='year.year', read_only=True, allow_null=True)
-    
-    # ВОТ ЭТОГО НЕ ХВАТАЛО! Достаем тип задачи из связанной таблицы TaskType
+
+    # Достаем тип задачи из связанной таблицы TaskType
     type_name = serializers.CharField(source='task_type.name', read_only=True, allow_null=True)
-    
+
     # Кастомные поля
     image = serializers.SerializerMethodField()
-    attachment = serializers.SerializerMethodField() 
+    attachment = serializers.SerializerMethodField()
 
     class Meta:
         model = Task
         fields = (
-            'id', 'external_id', 'task_number', 'task_slug', 'max_score', 
-            'type_name', # Теперь это поле объявлено выше
-            'task_topic', 'year', 'text', 'answer', 'image', 'image_url', 'attachment','video_url',
+            'id', 'external_id', 'task_number', 'task_slug', 'max_score',
+            'type_name',
+            'task_topic', 'year', 'text', 'answer', 'image', 'image_url', 'attachment', 'video_url',
         )
 
     def get_image(self, obj):
         if obj.image:
-            request = self.context.get('request')
-            url = obj.image.url
-            return request.build_absolute_uri(url) if request else url
+            # Относительный путь /media/... — одинаков для SSR и клиента
+            return obj.image.url
         return obj.image_url or ''
 
     def get_attachment(self, obj):
         if obj.attachment:
-            request = self.context.get('request')
-            url = obj.attachment.url
-            return request.build_absolute_uri(url) if request else url
+            return obj.attachment.url
         return None
 
 
@@ -47,4 +44,4 @@ class TaskSerializer(serializers.ModelSerializer):
 class TaskNumberSerializer(serializers.ModelSerializer):
     class Meta:
         model = TaskNumber
-        fields = ('number', 'topic', 'max_score', 'slug','title')
+        fields = ('number', 'topic', 'max_score', 'slug', 'title')
